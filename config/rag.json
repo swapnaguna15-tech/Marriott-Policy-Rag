@@ -1,0 +1,18 @@
+{
+  "index_version": "kb-2026.11.2",
+  "k": 50,
+  "top_n": 6,
+  "rrf_k": 60,
+  "fusion_weights": {"lexical_intents": [1.3, 1.0], "default": [1.0, 1.2]},
+  "abstain_threshold": 0.38,
+  "mmr_lambda": 0.75,
+  "contextual_header": true,
+  "profiles": {
+    "loyalty_terms":  {"by": "section",   "child": 40,  "overlap": 10},
+    "brand_standard": {"by": "clause",    "child": 60,  "overlap": 10},
+    "rate_policy":    {"by": "section",   "child": 60,  "overlap": 10},
+    "runbook":        {"by": "step",      "child": 80,  "overlap": 15},
+    "openapi":        {"by": "operation", "child": null, "overlap": 0},
+    "faq":            {"by": "qa_pair",   "child": null, "overlap": 0}
+  }
+}

@@ -1,0 +1,4 @@
+pydantic==2.14.4
+numpy==2.4.6
+mcp==2.3.0
+pytest==9.2.0
